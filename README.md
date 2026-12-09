@@ -12,44 +12,52 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abdullahbyte-mern&label=PROFILE+VIEWS&color=a855f7&style=for-the-badge" alt="profile views"/>
   <a href="https://github.com/abdullahbyte-mern?tab=followers"><img src="https://img.shields.io/github/followers/abdullahbyte-mern?label=FOLLOWERS&style=for-the-badge&color=00d4ff&labelColor=0d1117&logo=github" alt="followers"/></a>
-  <img src="https://img.shields.io/badge/STATUS-FULL%20STACK%20ENGINEER-22c55e?style=for-the-badge&labelColor=0d1117" alt="Full Stack Engineer"/>
+  <img src="https://img.shields.io/badge/STATUS-FULL%20STACK%20ENGINEER-22c55e?style=for-the-badge&labelColor=0d1117" alt="status"/>
 </p>
 
 <!-- ═════════════════════════════  ABOUT  ═════════════════════════════ -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/> &nbsp;About Me
 
-<table>
+<p align="center">
+  <img src="./assets/about-card.svg" width="100%" alt="whoami terminal card"/>
+</p>
+
+<table align="center">
 <tr>
-<td width="58%" valign="top">
-
-- 🚀 **Full Stack / Multi-Stack Developer** who ships end to end: UI, APIs, databases and cloud
-- 🧠 Fluent in **MERN**, **MEAN** and **Python / Django**, and I pick the stack the problem needs
-- 🏗️ Building **CRMs, dashboards, real-time systems** and data-heavy business platforms
-- ☁️ Containerize with **Docker**, deploy on **AWS**, automate with **CI/CD**
-- 🔐 I care about **security, performance and clean architecture**
-- 🌱 Always learning: **System Design, Kubernetes, AI integrations**
-- 🤝 Open to **collaborations, freelance and full-time roles**
-- ⚡ Fun fact: I debug faster with chai ☕
-
+<td align="center" width="33%" valign="top">
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular&theme=dark" height="40"/>
+<h3>🎨 Frontend Craft</h3>
+<sub>Pixel-sharp, responsive interfaces<br/>with React, Next.js & Angular<br/>that feel fast and look premium.</sub>
+<br/><br/>
 </td>
-<td width="42%" valign="top" align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding"/>
+<td align="center" width="33%" valign="top">
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,django,mongodb&theme=dark" height="40"/>
+<h3>⚙️ Backend Power</h3>
+<sub>Secure REST & GraphQL APIs,<br/>Node + Django services and<br/>databases tuned for scale.</sub>
+<br/><br/>
+</td>
+<td align="center" width="33%" valign="top">
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,aws,githubactions&theme=dark" height="40"/>
+<h3>☁️ Cloud & DevOps</h3>
+<sub>Dockerized everything, deployed<br/>on AWS with CI/CD pipelines<br/>that ship on every push.</sub>
+<br/><br/>
 </td>
 </tr>
 </table>
 
-```javascript
-const abdullah = {
-  role:        "Full Stack | Multi-Stack Developer",
-  frontend:    ["React", "Next.js", "Angular", "Vue", "TypeScript", "Tailwind"],
-  backend:     ["Node.js", "Express", "NestJS", "Django", "DRF", "FastAPI", "Flask"],
-  databases:   ["MongoDB", "PostgreSQL", "MySQL", "Redis", "Firebase"],
-  devops:      ["Docker", "Kubernetes", "AWS", "GitHub Actions", "Nginx", "Linux"],
-  stacks:      ["MERN", "MEAN", "PERN", "Django + React"],
-  philosophy:  "Make it work, make it right, make it fast.",
-  available:   true,
-};
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/🔭_BUILDING-CRMs_%26_Realtime_Dashboards-00d4ff?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/🌱_LEARNING-System_Design_·_K8s_·_AI-a855f7?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/🤝_OPEN_TO-Freelance_·_Full--time-22c55e?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/☕_FUEL-Chai_%26_Clean_Code-facc15?style=flat-square&labelColor=0d1117"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00d4ff,100:a855f7&height=2&section=header" width="100%"/>
+</p>
 
 <!-- ═════════════════════════════  STACKS  ═════════════════════════════ -->
 ## ⚡ Signature Stacks
