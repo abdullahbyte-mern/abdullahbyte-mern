@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abdullahbyte-mern&label=PROFILE+VIEWS&color=a855f7&style=for-the-badge" alt="profile views"/>
   <a href="https://github.com/abdullahbyte-mern?tab=followers"><img src="https://img.shields.io/github/followers/abdullahbyte-mern?label=FOLLOWERS&style=for-the-badge&color=00d4ff&labelColor=0d1117&logo=github" alt="followers"/></a>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-22c55e?style=for-the-badge&labelColor=0d1117" alt="Full Stack Engineer"/>
+  <img src="https://img.shields.io/badge/STATUS-FULL%20STACK%20ENGINEER-22c55e?style=for-the-badge&labelColor=0d1117" alt="Full Stack Engineer"/>
 </p>
 
 <!-- ═════════════════════════════  ABOUT  ═════════════════════════════ -->
